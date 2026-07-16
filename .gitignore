@@ -1,0 +1,33 @@
+# =====================================================================
+# 🛡️ AMAC PROJECT SECURITY - GIT IGNORE ARCHITECTURE
+# =====================================================================
+
+# 1. Mengunci Lingkungan Virtual (Mencegah folder 200MB+ terunggah)
+amac_env/
+venv/
+.venv/
+env/
+
+# 2. Mengunci Sandbox Data Pribadi Emen (Paling Krusial!)
+input_berkas/
+Jurnal_AMAC/
+amac_gui_config.json
+
+# 3. Mengunci Berkas Konfigurasi Lokal & Cache Streamlit
+.streamlit/
+*.env
+*.json
+!requirements.txt
+
+# 4. Berkas Sampah Sistem Operasi & Editor Kode
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.lnk
+
+# 5. Berkas Sampah Python Internal (Compiled Files)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
