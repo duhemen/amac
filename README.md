@@ -2,7 +2,7 @@
 
 Selamat datang di repositori **AMAC (AI Management Asisten Cerdas)**. Sistem ini adalah sebuah *Autonomous Agentic Workflow* lokal yang dirancang khusus untuk mengelola aset digital berantakan, melakukan klasifikasi makro, serta menyusun draf sintesis jurnal ilmiah standar Scopus lintas disiplin ilmu (Hukum, Ekonomi, Sosial, dan ICT) dengan gaya sitasi Harvard.
 
-Sistem ini berjalan **100% lokal dan offline** memanfaatkan komputer berspesifikasi tinggi (Intel i9 + NVIDIA RTX 4060) demi menjaga privasi penuh atas dokumen sensitif Anda.
+Sistem ini berjalan **100% lokal dan offline** memanfaatkan komputer ber Spesifikasi Minimum: Intel Core i5 / AMD Ryzen 5, RAM 16GB, GPU dengan 8GB demi menjaga privasi penuh atas dokumen sensitif Anda.
 
 ---
 
